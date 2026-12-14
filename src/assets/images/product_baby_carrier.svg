@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F6F5F2"/>
+  <ellipse cx="200" cy="342" rx="96" ry="14" fill="#E3DFD7"/>
+  <!-- Shoulder straps -->
+  <path d="M138 78C128 118 118 168 122 225L154 225C154 176 158 122 164 82C165 74 159 68 151 68C144 68 139 72 138 78Z" fill="#5D736F"/>
+  <path d="M262 78C272 118 282 168 278 225L246 225C246 176 242 122 236 82C235 74 241 68 249 68C256 68 261 72 262 78Z" fill="#5D736F"/>
+  <!-- Top cushioned head support -->
+  <path d="M150 108C150 96 160 88 172 88H228C240 88 250 96 250 108V142H150V108Z" fill="#738A85"/>
+  <!-- Main ergonomic carrier body -->
+  <path d="M132 136H268C278 136 286 144 284 154L270 256C267 278 248 294 226 294H174C152 294 133 278 130 256L116 154C114 144 122 136 132 136Z" fill="#829A95"/>
+  <!-- Breathable mesh center panel -->
+  <rect x="156" y="152" width="88" height="106" rx="22" fill="#A4B8B3"/>
+  <path d="M170 172H230M166 192H234M166 212H234M170 232H230" stroke="#738A85" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <!-- Waistbelt -->
+  <rect x="112" y="282" width="176" height="36" rx="14" fill="#4B5E5A"/>
+  <rect x="182" y="288" width="36" height="24" rx="6" fill="#2F3B38"/>
+  <!-- Safety buckles -->
+  <rect x="128" y="128" width="22" height="16" rx="4" fill="#3B4946"/>
+  <rect x="250" y="128" width="22" height="16" rx="4" fill="#3B4946"/>
+</svg>

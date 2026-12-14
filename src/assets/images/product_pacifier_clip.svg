@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F7FA"/>
+  <ellipse cx="200" cy="336" rx="92" ry="13" fill="#E2E6EE"/>
+  <!-- Beaded pacifier clip chain -->
+  <circle cx="110" cy="112" r="18" fill="#D4A373" stroke="#BC8A5F" stroke-width="3"/>
+  <circle cx="110" cy="112" r="9" fill="#E9C8A6"/>
+  <circle cx="136" cy="138" r="14" fill="#F2CFC2"/>
+  <circle cx="160" cy="162" r="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="184" cy="186" r="14" fill="#A5C0B7"/>
+  <circle cx="208" cy="210" r="14" fill="#D4A373"/>
+  <!-- Orthodontic pacifier shield -->
+  <path d="M214 216C198 202 184 222 196 244C204 260 220 278 244 282C268 286 286 270 282 246C278 222 260 206 244 198C228 190 224 226 214 216Z" fill="#E5987E"/>
+  <!-- Pacifier center button & ring -->
+  <circle cx="242" cy="242" r="20" fill="#FFFDF9"/>
+  <circle cx="242" cy="242" r="12" fill="#F2CFC2"/>
+  <path d="M224 256C214 268 218 290 236 294C254 298 270 282 264 264" stroke="#FFFDF9" stroke-width="6" stroke-linecap="round"/>
+  <!-- Silicone nipple -->
+  <path d="M268 226C284 214 304 218 308 232C312 246 296 260 276 254Z" fill="#F4EDE4" stroke="#DDD2C3" stroke-width="2.5"/>
+  <!-- Silicone star teether -->
+  <path d="M292 108L302 132L328 134L308 150L314 176L292 162L270 176L276 150L256 134L282 132Z" fill="#9BB7B0" stroke="#7E9C95" stroke-width="3" stroke-linejoin="round"/>
+</svg>

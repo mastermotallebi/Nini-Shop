@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F7F5F2"/>
+  <ellipse cx="200" cy="340" rx="122" ry="15" fill="#E5E0D8"/>
+  <!-- Outer padded baby nest bumper -->
+  <path d="M114 292C96 292 84 276 84 252V172C84 106 136 58 200 58C264 58 316 106 316 172V252C316 276 304 292 286 292H114Z" fill="#ECE4D8" stroke="#D8CBB9" stroke-width="4"/>
+  <!-- Inner sleep mattress -->
+  <path d="M126 270V176C126 132 158 98 200 98C242 98 274 132 274 176V270H126Z" fill="#FFFDF9" stroke="#E4DACB" stroke-width="3"/>
+  <!-- Soft quilted cloud pillow -->
+  <path d="M158 148C150 148 144 142 144 134C144 126 150 120 158 120C162 110 174 106 184 110C192 104 208 104 216 110C226 106 238 110 242 120C250 120 256 126 256 134C256 142 250 148 242 148H158Z" fill="#F3ECE1" stroke="#DFD3C3" stroke-width="2.5"/>
+  <!-- Delicate star pattern on mattress -->
+  <circle cx="164" cy="196" r="4" fill="#D4C4B0"/>
+  <circle cx="232" cy="186" r="4" fill="#D4C4B0"/>
+  <circle cx="198" cy="224" r="4" fill="#D4C4B0"/>
+  <circle cx="170" cy="244" r="3" fill="#D4C4B0"/>
+  <circle cx="228" cy="238" r="3" fill="#D4C4B0"/>
+  <!-- Bottom tie ribbon -->
+  <path d="M188 292L168 320M212 292L232 320" stroke="#C8B49B" stroke-width="5" stroke-linecap="round"/>
+  <rect x="180" y="280" width="40" height="22" rx="8" fill="#D95814" fill-opacity="0.78"/>
+</svg>

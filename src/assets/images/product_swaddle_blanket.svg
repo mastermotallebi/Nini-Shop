@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F8F6F2"/>
+  <ellipse cx="200" cy="340" rx="110" ry="15" fill="#E6E0D6"/>
+  <!-- Folded knitted blanket base -->
+  <rect x="76" y="220" width="248" height="104" rx="26" fill="#F2E2CE" stroke="#DFC7AC" stroke-width="3"/>
+  <path d="M96 254H304M96 286H304" stroke="#E2CBB0" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <!-- Hooded swaddle wrap -->
+  <path d="M118 96C118 68 148 52 200 52C252 52 282 68 282 96V228C282 246 266 260 248 260H152C134 260 118 246 118 228V96Z" fill="#FFFDF9" stroke="#E4DACB" stroke-width="3"/>
+  <!-- Cute bear ears on hood -->
+  <circle cx="136" cy="70" r="20" fill="#F7EFE4" stroke="#E4DACB" stroke-width="3"/>
+  <circle cx="136" cy="70" r="10" fill="#E8C5B0"/>
+  <circle cx="264" cy="70" r="20" fill="#F7EFE4" stroke="#E4DACB" stroke-width="3"/>
+  <circle cx="264" cy="70" r="10" fill="#E8C5B0"/>
+  <!-- Inner hood lining -->
+  <path d="M144 96C144 76 168 68 200 68C232 68 256 76 256 96C256 122 232 138 200 138C168 138 144 122 144 96Z" fill="#F4EBE0"/>
+  <!-- Crossed swaddle flaps -->
+  <path d="M118 148L244 236" stroke="#E2D6C5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M282 148L156 236" stroke="#E2D6C5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Satin ribbon bow -->
+  <path d="M188 206C174 196 164 206 172 216C178 222 190 214 198 210C206 214 218 222 224 216C232 206 222 196 208 206L198 210Z" fill="#D95814" fill-opacity="0.82"/>
+</svg>
